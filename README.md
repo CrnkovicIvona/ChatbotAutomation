@@ -37,12 +37,14 @@ This project provides a highly scalable script for automated testing of chatbots
 
 # Script Demo Video
 
-This repository includes a demo video that showcases the execution and capabilities of the script. The video demonstrates:
+This repository includes a demo video that showcases the execution and capabilities of the script:
 
 - How to run the script
 - Key features and functionalities
 
-Watch the demo video to get a better understanding of how the script works and what it can do.
+[![Watch the demo video](demo-video-thumbnail.png)](https://crnkovicivona.github.io/ChatbotAutomation/)
+
+Click the preview to open the video player on GitHub Pages.
 
 ## License
 This repository is licensed under the MIT License.
